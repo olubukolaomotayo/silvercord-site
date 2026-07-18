@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Reviews · Silvercord Consulting</title>
+<meta name="description" content="What clients and colleagues say about working with Silvercord Consulting on software testing and quality engineering." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="index.html" style="text-decoration:none">
+      <img src="logo.svg" alt="Silvercord Consulting" class="brand-logo" />
+    </a>
+    <nav class="links">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#about">About</a>
+      <a class="active" href="reviews.html">Reviews</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero compact">
+  <svg class="cord" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#9ec9e0" stroke-width="1.2">
+      <path d="M-50 120 C 300 40, 500 200, 850 120 S 1300 40, 1300 120"/>
+      <path d="M-50 150 C 300 70, 500 230, 850 150 S 1300 70, 1300 150"/>
+      <path d="M-50 250 C 300 170, 500 330, 850 250 S 1300 170, 1300 250"/>
+      <path d="M-50 280 C 300 200, 500 360, 850 280 S 1300 200, 1300 280"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <span class="kicker">In their words</span>
+    <h1>What it's like to work with me</h1>
+    <p class="sub">A few words from the teams and people I have partnered with. If we have worked together, I would be grateful to hear yours.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#leave-a-review">
+        Leave a review
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS (auto-filled from approved submissions) ============ -->
+<section id="reviews">
+  <div class="wrap">
+    <div id="review-grid" class="review-grid">
+      <!-- Cards are rendered here by reviews.js -->
+    </div>
+    <p id="reviews-empty" class="review-note" style="display:none">Reviews are on their way. If we have worked together, yours would be very welcome below.</p>
+  </div>
+</section>
+
+<!-- ============ LEAVE A REVIEW (branded form) ============ -->
+<section id="leave-a-review" style="background:var(--mist)">
+  <div class="wrap wrap-narrow">
+    <div class="section-head" style="text-align:center;margin:0 auto 30px">
+      <div class="eyebrow">Have we worked together?</div>
+      <h2>Share a review</h2>
+      <p>It takes a minute, and every review is read and approved before it appears. Thank you for taking the time.</p>
+    </div>
+
+    <form id="review-form" class="s-form" novalidate>
+      <div class="field">
+        <label for="rf-name">Your name <span class="req">*</span></label>
+        <input id="rf-name" name="name" type="text" autocomplete="name" required />
+      </div>
+
+      <div class="field">
+        <label for="rf-credit">How should I credit you?</label>
+        <select id="rf-credit" name="credit">
+          <option value="full">Full name</option>
+          <option value="initial">First name and last initial</option>
+          <option value="anon">Role only (keep my name private)</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="rf-role">Your role or title <span class="req">*</span></label>
+        <input id="rf-role" name="role" type="text" placeholder="e.g. Product Lead" required />
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="rf-company">Company or organization</label>
+          <input id="rf-company" name="company" type="text" />
+        </div>
+        <div class="field field-check">
+          <label class="check">
+            <input id="rf-showcompany" name="showCompany" type="checkbox" />
+            <span>Okay to show my company name</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="rf-quote">Your review <span class="req">*</span></label>
+        <textarea id="rf-quote" name="quote" rows="4" placeholder="What was it like working together, and what changed for your team? Two to four sentences is perfect." required></textarea>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="rf-rating">Rating</label>
+          <select id="rf-rating" name="rating">
+            <option value="5">★★★★★ (5)</option>
+            <option value="4">★★★★ (4)</option>
+            <option value="3">★★★ (3)</option>
+            <option value="2">★★ (2)</option>
+            <option value="1">★ (1)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="rf-linkedin">LinkedIn profile (optional)</label>
+          <input id="rf-linkedin" name="linkedin" type="url" placeholder="https://linkedin.com/in/..." />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="rf-email">Your email <span class="req">*</span> <span class="hint">(kept private, never shown on the site)</span></label>
+        <input id="rf-email" name="email" type="email" autocomplete="email" required />
+      </div>
+
+      <div class="field field-check">
+        <label class="check">
+          <input id="rf-consent" name="consent" type="checkbox" required />
+          <span>I give Silvercord Consulting permission to display this review, along with my chosen name and role, on its website. <span class="req">*</span></span>
+        </label>
+      </div>
+
+      <button type="submit" class="btn btn-primary" id="rf-submit">
+        Submit review
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+      <p id="rf-error" class="form-msg error" style="display:none"></p>
+    </form>
+
+    <div id="rf-thanks" class="form-thanks" style="display:none">
+      <div class="thanks-mark">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#2E86AB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+      </div>
+      <h3>Thank you</h3>
+      <p>Your review has been received. I read every one personally, and it will appear on the site once approved.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="brand-f">
+      <img src="logo-white.png" alt="Silvercord Consulting" class="footer-logo" />
+    </div>
+    <div>© 2026 Olubukola Omotayo · <a href="https://linktr.ee/BukolaOnQA" target="_blank" rel="noopener">Connect</a></div>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="reviews.js"></script>
+</body>
+</html>
